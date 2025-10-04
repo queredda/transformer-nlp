@@ -1,0 +1,16 @@
+{
+    "claudeCodeChat.permissions.yoloMode": true,
+    // VS Code settings adapted from Zed configuration
+    "files.autoSave": "afterDelay",
+    "files.autoSaveDelay": 1000,
+    "terminal.integrated.fontFamily": "monospace",
+    "workbench.editor.enablePreview": false,
+    "files.associations": {
+        "*.py": "python"
+    },
+    "editor.tabSize": 2,
+    "editor.minimap.enabled": false,
+    "editor.fontSize": 15,
+    "window.zoomLevel": 0,
+    "editor.fontFamily": "Consolas, 'Courier New', monospace"
+}
